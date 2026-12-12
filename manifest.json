@@ -1,0 +1,17 @@
+{
+  "api": 2,
+  "name": "Usage limits contributors",
+  "version": "1.0.0",
+  "title": "Usage limits",
+  "placement": {
+    "x": "right",
+    "y": "top"
+  },
+  "size": "content",
+  "presence": {
+    "code": true
+  },
+  "reads": [
+    "quota.snapshot"
+  ]
+}
