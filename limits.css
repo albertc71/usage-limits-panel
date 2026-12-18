@@ -98,7 +98,6 @@
 }
 
 .usage-limits time.limit-time {
-  cursor: help;
   margin-inline-start: var(--limit-reset-gap);
 }
 
