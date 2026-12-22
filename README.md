@@ -36,14 +36,14 @@ Resets are shown as a day, month and 24-hour time, in the time zone of the compu
 
 If a reset time has already passed, the hint says "Reset was due" and the panel keeps the last reading until a newer one arrives. "Reset unknown" means there was no usable timestamp.
 
+### Stale readings
+
+When Infinitary carries an old reading forward, its bar and number are dimmed and the panel shows its age, such as "As of 47m ago". Stale readings have no tick or pace colour.
+
 <p align="center">
   <img src="docs/usage-limits-reset.webp" alt="Usage limits with a reset time hovered: a label gives the weekday, year and time zone of the reset. Then Tab moves focus to the first reset, which shows its label and a focus ring, and Escape hides the label." width="280">
   <img src="docs/usage-limits-stale.webp" alt="Usage limits where one account's reading goes stale: its bars and numbers dim and a line reads As of 47m ago, while the other account keeps its live colours." width="280">
 </p>
-
-### Stale readings
-
-When Infinitary carries an old reading forward, its bar and number are dimmed and the panel shows its age, such as "As of 47m ago". Stale readings have no tick or pace colour.
 
 ### Accounts
 
